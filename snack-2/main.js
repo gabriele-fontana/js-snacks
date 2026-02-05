@@ -9,6 +9,7 @@ if (word1.length > word2.length){
     }else if(word2.length > word1.length){
     console.log(word1, word2)
 
-    }else 
+    }else {
         console.log('le parole hanno la stessa lunghezza');
-        
+
+    }
